@@ -1,0 +1,80 @@
+@font-face {
+    font-family: 'Bowler';
+    src: url(../../fonts/Bowler.ttf);
+}
+@font-face {
+    font-family: 'LackRegular';
+    src: url(../../fonts/LackRegular.otf);
+}
+
+.dayInfo {
+    width: 90%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    flex-wrap: wrap;
+    margin: 1vh 0 1vh 0;
+    background-color: #55A3CC;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px #94B0DA;
+}
+
+.dayName {
+    width: 100%;
+    text-align: center;
+    font-family: 'Bowler';
+    font-size: calc(14px + 5vmin);
+    margin: 2vh 0 2vh 0;
+}
+
+.weatherDataHeader_container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: calc(5px + 2vmin);
+    font-family: 'Bowler';
+}
+
+.weatherDataHeader {
+    width: 50%;
+    height: auto;
+    text-align: center;
+}
+
+.weatherData_container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    text-align: center;
+    margin: 1vmin 0 2vmin 0;
+    border-bottom: 1px solid #DCEDFF;
+}
+
+.weatherDataLeft {
+    width: 50%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    font-size: calc(14px + 2vmin);
+    margin: 0 0 0 0;
+    font-family: 'LackRegular';
+}
+.weatherDataRight {
+    width: 50%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    font-size: calc(14px + 2vmin);
+    margin: 0;
+    font-family: 'LackRegular';
+}

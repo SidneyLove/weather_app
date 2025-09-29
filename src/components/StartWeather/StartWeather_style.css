@@ -1,0 +1,13 @@
+.startWeatherAppHeader_container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.startWeatherAppHeader {
+    color: #55A3CC;
+    font-size: calc(28px + 10vmin);
+    text-align: center;
+    font-family: 'Bowler';
+}
